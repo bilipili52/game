@@ -125,12 +125,10 @@ main {
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
 }
 
-.card-links {
-  max-width: 1000px;
-}
-
+.card-links,
 .card-text {
   max-width: 1100px;
+  width: 100%;
 }
 
 /* Внутри карточки ссылок убираем лишние внешние отступы у .link-bar */
