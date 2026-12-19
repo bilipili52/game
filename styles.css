@@ -41,11 +41,16 @@ h3 {
 main,
 main p,
 main b,
-main strong,
+main strong {
+  color: #000;
+  font-family: "Gabriela", Georgia, serif;
+}
+
+/* Заголовки в main — чёрные, но остаются на Playfair Display SC */
 main h2,
 main h3 {
   color: #000;
-  font-family: "Gabriela", Georgia, serif;
+  font-family: "Playfair Display SC", Georgia, serif;
 }
 
 .large-text {
