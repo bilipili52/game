@@ -233,7 +233,7 @@ main {
 
 .tab-panel.active {
   display: block;
-  animation: tabFadeIn 0.3s ease forwards;
+  animation: tabFadeIn 0.4s ease forwards;
 }
 
 @keyframes tabFadeIn {
