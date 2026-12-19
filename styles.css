@@ -78,14 +78,21 @@ main a:hover {
   text-decoration-thickness: 2px;
 }
 
-/* Верхний блок с картинкой — сплошной белый фон до черты */
+/* Убираем любые внешние отступы, чтобы фон доходил до краёв */
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+/* Верхний блок — белый на всю ширину, без боковых отступов */
 .hero {
   background-color: #ffffff;
-  padding: 20px 20px 20px;
+  width: 100%;
+  padding: 20px 0;
   margin: 0;
 }
 
-/* Черта на всю ширину */
+/* Черта — вплотную, без отступов сверху/снизу */
 .divider {
   border: none;
   height: 1px;
@@ -93,6 +100,7 @@ main a:hover {
   margin: 0;
   background: #c9c4b8;
   box-shadow: 0 1px 0 rgba(255, 255, 255, 0.6);
+  display: block;
 }
 
 /* Контент */
