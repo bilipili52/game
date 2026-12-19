@@ -16,7 +16,6 @@ body {
     radial-gradient(circle at 85% 15%, rgba(210, 205, 195, 0.35) 0%, rgba(210, 205, 195, 0) 50%),
     linear-gradient(180deg, #faf9f6 0%, #f1efe9 100%);
   background-attachment: fixed;
-  padding: 20px;
   overflow-x: hidden;
 }
 
@@ -49,14 +48,27 @@ main a:hover {
   color: #000;
 }
 
-/* Разделитель под изображением */
+/* Верхний блок с картинкой — сплошной белый фон */
+.hero {
+  background-color: #ffffff;
+  padding: 20px 20px 0;
+}
+
+/* Черта на всю ширину */
 .divider {
   border: none;
   height: 1px;
-  max-width: 1100px;
-  margin: 40px auto;
-  background: linear-gradient(90deg, transparent 0%, #c9c4b8 15%, #c9c4b8 85%, transparent 100%);
+  width: 100%;
+  margin: 0;
+  background: #c9c4b8;
   box-shadow: 0 1px 0 rgba(255, 255, 255, 0.6);
+}
+
+/* Контент */
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px;
 }
 
 /* Минималистичная навигация */
@@ -103,15 +115,10 @@ main a:hover {
   outline-offset: 2px;
 }
 
-/* Контент */
-main {
-  max-width: 1100px;
-  margin: 0 auto;
-}
-
 /* Адаптив */
 @media (max-width: 600px) {
-  body { padding: 12px; }
+  .hero { padding: 12px 12px 0; }
+  main { padding: 12px; }
   .large-text { font-size: 18px; }
   .pill { font-size: 13px; padding: 8px 14px; }
 }
