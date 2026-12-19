@@ -133,8 +133,10 @@ main {
 
 /* Внутри карточки ссылок убираем лишние внешние отступы у .link-bar */
 .card-links .link-bar {
-  margin: 0;
+  margin: 0 auto;
   padding: 0;
+  max-width: 100%;
+  justify-content: center;
 }
 
 /* Минималистичная навигация */
