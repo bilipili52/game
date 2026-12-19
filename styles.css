@@ -108,10 +108,11 @@ main a:hover {
   display: block;
 }
 
-/* Контент */
+/* Контент: main на всю ширину, чтобы фон растягивался от края до края */
 main {
-  max-width: 1100px;
-  margin: 0 auto;
+  max-width: none;
+  width: 100%;
+  margin: 0;
   padding: 20px;
   background-size: cover;
   background-position: center;
@@ -340,4 +341,4 @@ main {
   background-position: center;
   background-repeat: no-repeat;
   cursor: pointer;
-  transition: transform 0.2s ease, box-shadow 0.2s ease,
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s
