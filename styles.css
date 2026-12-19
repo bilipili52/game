@@ -49,6 +49,16 @@ main a:hover {
   color: #000;
 }
 
+/* Разделитель под изображением */
+.divider {
+  border: none;
+  height: 1px;
+  max-width: 1100px;
+  margin: 40px auto;
+  background: linear-gradient(90deg, transparent 0%, #c9c4b8 15%, #c9c4b8 85%, transparent 100%);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.6);
+}
+
 /* Минималистичная навигация */
 .link-bar {
   display: flex;
