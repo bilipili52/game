@@ -23,7 +23,7 @@ body {
 h1, h2, h3 {
   font-family: "Playfair Display SC", Georgia, serif;
   letter-spacing: 0.5px;
-  color: #111;
+  color: #000;
 }
 
 h2 {
@@ -36,6 +36,16 @@ h3 {
   line-height: 1.3;
 }
 
+/* Весь текст в main — обычный чёрный */
+main,
+main p,
+main b,
+main strong,
+main h2,
+main h3 {
+  color: #000;
+}
+
 .large-text {
   font-size: 18px;
   line-height: 1.6;
@@ -45,7 +55,7 @@ h3 {
   font-size: 12px;
 }
 
-/* Ссылки в тексте */
+/* Ссылки в тексте — коричневые */
 main a {
   color: #6b5b3e;
   text-decoration: underline;
@@ -56,6 +66,7 @@ main a {
 
 main a:hover {
   color: #000;
+  text-decoration-thickness: 2px;
 }
 
 /* Верхний блок с картинкой — сплошной белый фон */
