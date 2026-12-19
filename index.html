@@ -250,7 +250,21 @@
 		</section>
 	</main>
 
+	<!-- Боковая панель выбора фона -->
+	<aside class="bg-panel" aria-label="Выбор фона">
+		<div class="bg-swatches">
+			<button class="bg-swatch" type="button" data-bg="https://images.hdqwalls.com/download/windows-xp-bliss-4k-lu-2560x1600.jpg" style="background-image:url('https://images.hdqwalls.com/download/windows-xp-bliss-4k-lu-2560x1600.jpg')" aria-label="Фон 1"></button>
+			<button class="bg-swatch" type="button" data-bg="https://i.pinimg.com/736x/05/31/e1/0531e17692a43cfb8b652b8fb3631e87.jpg" style="background-image:url('https://i.pinimg.com/736x/05/31/e1/0531e17692a43cfb8b652b8fb3631e87.jpg')" aria-label="Фон 2"></button>
+			<button class="bg-swatch" type="button" data-bg="https://avatars.mds.yandex.net/i?id=55b116f61c1be54fb50033a26c8d9058_l-5405548-images-thumbs&n=13" style="background-image:url('https://avatars.mds.yandex.net/i?id=55b116f61c1be54fb50033a26c8d9058_l-5405548-images-thumbs&n=13')" aria-label="Фон 3"></button>
+			<button class="bg-swatch" type="button" data-bg="https://avatars.mds.yandex.net/i?id=f0470a86bdb2b10150ee718a565dca44_l-5537386-images-thumbs&n=13" style="background-image:url('https://avatars.mds.yandex.net/i?id=f0470a86bdb2b10150ee718a565dca44_l-5537386-images-thumbs&n=13')" aria-label="Фон 4"></button>
+			<button class="bg-swatch" type="button" data-bg="https://cdn.mos.cms.futurecdn.net/btHDtsCPVaF8PHdTZMU2zc.jpg" style="background-image:url('https://cdn.mos.cms.futurecdn.net/btHDtsCPVaF8PHdTZMU2zc.jpg')" aria-label="Фон 5"></button>
+			<button class="bg-swatch" type="button" data-bg="https://i.pinimg.com/originals/fd/6d/d4/fd6dd415b509294d621b419efe44f0ff.jpg" style="background-image:url('https://i.pinimg.com/originals/fd/6d/d4/fd6dd415b509294d621b419efe44f0ff.jpg')" aria-label="Фон 6"></button>
+		</div>
+		<button class="bg-reset" type="button">Сброс</button>
+	</aside>
+
 	<script>
+		// Табы
 		const tabs = document.querySelectorAll('.tab');
 		const panels = document.querySelectorAll('.tab-panel');
 
@@ -269,6 +283,38 @@
 				document.querySelector(`.tab-panel[data-panel="${target}"]`)?.classList.add('active');
 			});
 		});
+
+		// Смена фона main
+		const mainEl = document.querySelector('main');
+		const swatches = document.querySelectorAll('.bg-swatch');
+		const resetBtn = document.querySelector('.bg-reset');
+
+		function applyBg(url) {
+			if (url) {
+				mainEl.style.backgroundImage = `url('${url}')`;
+				mainEl.classList.add('has-bg');
+			} else {
+				mainEl.style.backgroundImage = '';
+				mainEl.classList.remove('has-bg');
+			}
+			swatches.forEach((s) => {
+				s.classList.toggle('active', s.dataset.bg === url);
+			});
+			if (url) {
+				localStorage.setItem('mainBg', url);
+			} else {
+				localStorage.removeItem('mainBg');
+			}
+		}
+
+		swatches.forEach((s) => {
+			s.addEventListener('click', () => applyBg(s.dataset.bg));
+		});
+		resetBtn.addEventListener('click', () => applyBg(null));
+
+		// Восстановить сохранённый фон
+		const saved = localStorage.getItem('mainBg');
+		if (saved) applyBg(saved);
 	</script>
 </body>
 
