@@ -115,6 +115,30 @@ main {
   padding: 20px;
 }
 
+/* Карточки с закруглёнными углами */
+.card {
+  background: #ffffff;
+  border: 1px solid #e2e0da;
+  border-radius: 16px;
+  padding: 24px;
+  margin: 20px auto;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.card-links {
+  max-width: 1000px;
+}
+
+.card-text {
+  max-width: 1100px;
+}
+
+/* Внутри карточки ссылок убираем лишние внешние отступы у .link-bar */
+.card-links .link-bar {
+  margin: 0;
+  padding: 0;
+}
+
 /* Минималистичная навигация */
 .link-bar {
   display: flex;
@@ -167,4 +191,5 @@ main {
   h2 { font-size: 22px; }
   h3 { font-size: 18px; }
   .pill { font-size: 13px; padding: 8px 14px; }
+  .card { padding: 16px; border-radius: 12px; }
 }
