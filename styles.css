@@ -126,7 +126,8 @@ main {
 }
 
 .card-links,
-.card-text {
+.card-text,
+.card-gallery {
   max-width: 1100px;
   width: 100%;
 }
@@ -203,7 +204,7 @@ main {
   border: 1px solid transparent;
   border-radius: 4px;
   cursor: pointer;
-  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+  transition: background 0.4s ease, color 0.4s ease, border-color 0.4s ease;
 }
 
 .tab:hover {
@@ -256,6 +257,49 @@ main {
 .tab-panel > :first-child { margin-top: 0; }
 .tab-panel > :last-child { margin-bottom: 0; }
 
+/* Третья карточка — галерея */
+.quote {
+  margin: 0 0 16px;
+  padding: 0;
+  font-family: "Playfair Display SC", Georgia, serif;
+  font-size: 20px;
+  line-height: 1.5;
+  color: #000;
+  text-align: left;
+}
+
+.quote-author {
+  display: block;
+  margin-top: 8px;
+  text-align: right;
+  font-style: italic;
+  font-size: 16px;
+  color: #6b5b3e;
+}
+
+.gallery-figure {
+  margin: 0;
+  text-align: center;
+}
+
+.gallery-figure img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.gallery-figure figcaption {
+  margin-top: 8px;
+  font-family: "Playfair Display SC", Georgia, serif;
+  font-size: 15px;
+  font-style: italic;
+  color: #6b5b3e;
+  text-align: right;
+}
+
 /* Адаптив */
 @media (max-width: 600px) {
   .hero { padding: 12px 0; }
@@ -267,4 +311,7 @@ main {
   .card { padding: 16px; border-radius: 12px; }
   .tab { font-size: 14px; padding: 6px 12px; border-radius: 4px; }
   .tab-panel h2 { font-size: 19px; }
+  .quote { font-size: 17px; }
+  .quote-author { font-size: 14px; }
+  .gallery-figure figcaption { font-size: 13px; }
 }
