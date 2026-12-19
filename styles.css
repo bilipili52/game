@@ -20,6 +20,12 @@ body {
 }
 
 /* Заголовки — Playfair Display SC */
+h1, h2, h3 {
+  font-family: "Playfair Display SC", Georgia, serif;
+  letter-spacing: 0.5px;
+  color: #111;
+}
+
 h2 {
   font-size: 28px;
   line-height: 1.25;
