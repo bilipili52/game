@@ -113,6 +113,10 @@ main {
   max-width: 1100px;
   margin: 0 auto;
   padding: 20px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  transition: background-color 0.5s ease;
 }
 
 /* Карточки с закруглёнными углами */
@@ -300,18 +304,40 @@ main {
   text-align: right;
 }
 
-/* Адаптив */
-@media (max-width: 600px) {
-  .hero { padding: 12px 0; }
-  main { padding: 12px; }
-  .large-text { font-size: 16px; font-family: "Gabriela", Georgia, serif; }
-  h2 { font-size: 22px; }
-  h3 { font-size: 18px; }
-  .pill { font-size: 13px; padding: 8px 14px; }
-  .card { padding: 16px; border-radius: 12px; }
-  .tab { font-size: 14px; padding: 6px 12px; border-radius: 4px; }
-  .tab-panel h2 { font-size: 19px; }
-  .quote { font-size: 17px; }
-  .quote-author { font-size: 14px; }
-  .gallery-figure figcaption { font-size: 13px; }
+/* Боковая панель выбора фона */
+.bg-panel {
+  position: fixed;
+  top: 50%;
+  right: 16px;
+  transform: translateY(-50%);
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid #e2e0da;
+  border-radius: 20px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
 }
+
+.bg-swatches {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.bg-swatch {
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  border: 1px solid #d6d3cc;
+  border-radius: 8px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease,
