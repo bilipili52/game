@@ -6,8 +6,12 @@
   box-sizing: border-box;
 }
 
-body {
+html, body {
   margin: 0;
+  padding: 0;
+}
+
+body {
   min-height: 100vh;
   font-family: system-ui, Arial, Helvetica, sans-serif;
   color: #1f1f1f;
@@ -78,13 +82,7 @@ main a:hover {
   text-decoration-thickness: 2px;
 }
 
-/* Убираем любые внешние отступы, чтобы фон доходил до краёв */
-html, body {
-  margin: 0;
-  padding: 0;
-}
-
-/* Верхний блок — белый на всю ширину, без боковых отступов */
+/* Верхний блок с картинкой — сплошной белый фон до черты */
 .hero {
   background-color: #ffffff;
   width: 100%;
@@ -92,7 +90,14 @@ html, body {
   margin: 0;
 }
 
-/* Черта — вплотную, без отступов сверху/снизу */
+/* Убираем отступы у абзаца с картинкой, чтобы белый фон доходил до черты */
+.hero p,
+.hero .container,
+.hero .text-content {
+  margin: 0;
+}
+
+/* Черта на всю ширину */
 .divider {
   border: none;
   height: 1px;
@@ -156,7 +161,7 @@ main {
 
 /* Адаптив */
 @media (max-width: 600px) {
-  .hero { padding: 12px 12px 0; }
+  .hero { padding: 12px 0; }
   main { padding: 12px; }
   .large-text { font-size: 16px; font-family: "Gabriela", Georgia, serif; }
   h2 { font-size: 22px; }
